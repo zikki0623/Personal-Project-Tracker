@@ -10,5 +10,5 @@ window.projectLogConfig = {
     appId: "1:255156874548:web:a13fe14e6e884ee0014961",
   },
   // Needed for the app on an iPhone home screen. Ends in .apps.googleusercontent.com
-  googleClientId: "",
+  googleClientId: "255156874548-629bu3or414ck1nhok0lv7csl4kdpb6p.apps.googleusercontent.com",
 };
